@@ -1,0 +1,22 @@
+.continent-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+.continent-list__item {
+  margin: 6px 0;
+}
+
+.continent-list__link {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  display: inline-block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.continent-list__link:hover {
+  background: #ccc;
+}

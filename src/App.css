@@ -1,0 +1,33 @@
+.toolbar {
+  width: 100%;
+  padding: 8px 12px;
+  background: #f3f3f3;
+  border-bottom: 1px solid #ccc;
+  display: flex;
+  gap: 8px;
+}
+
+.toolbar__btn {
+  padding: 4px 10px;
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.app {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 12px;
+}
+
+.app__title-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.app__divider {
+  margin: 10px 0 20px;
+  border: 0;
+  border-top: 1px solid #ccc;
+}

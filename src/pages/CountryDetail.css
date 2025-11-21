@@ -1,0 +1,26 @@
+.country-detail__header {
+  display: flex;
+  align-items: center;
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.country-detail__emoji {
+  margin-right: 8px;
+}
+
+.country-detail__favorite-button {
+  margin-left: 10px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  font-size: 1.4rem;
+}
+
+.country-detail__info {
+  margin-top: 1rem;
+}
+
+.country-detail__info-item {
+  margin: 4px 0;
+}
