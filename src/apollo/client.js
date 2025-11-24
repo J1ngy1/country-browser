@@ -1,6 +1,12 @@
 import { ApolloClient, InMemoryCache, makeVar, HttpLink } from "@apollo/client";
 
-export const favoriteCountriesVar = makeVar([]);
+const stored = JSON.parse(localStorage.getItem("fav") || "[]");
+
+export const favoriteCountriesVar = makeVar(stored);
+
+favoriteCountriesVar.onNextChange((value) => {
+  localStorage.setItem("fav", JSON.stringify(value));
+});
 
 const httpLink = new HttpLink({
   uri: "https://countries.trevorblades.com/",
